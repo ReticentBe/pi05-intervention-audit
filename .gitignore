@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local experiment outputs and model artifacts
+outputs/
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/

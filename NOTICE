@@ -1,0 +1,8 @@
+PI0.5 Intervention Audit
+Copyright 2026 ReticentBe
+
+This repository contains code adapted from Hugging Face LeRobot v0.6.1,
+licensed under the Apache License, Version 2.0. The adapted source locations
+and the deliberate interface differences are documented in core/policy.py.
+
+LeRobot: https://github.com/huggingface/lerobot

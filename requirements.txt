@@ -1,0 +1,9 @@
+# Install a CUDA-compatible PyTorch build before installing this file:
+# https://pytorch.org/get-started/locally/
+#
+# The released config uses standard LIBERO. The PI0.5 checkpoint and LIBERO
+# assets are not distributed with this repository; see README.md for setup.
+numpy
+PyYAML>=6.0
+torch
+lerobot[pi,libero]==0.6.1
